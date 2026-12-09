@@ -1,5 +1,6 @@
 id	artist_id	title	isrc	mbid
 t0010928256cb90b3	ab80157c235e6	Come Away With Me		
+t0014fcf7f666269b	a84647ac0a061	Fillmore		
 t003864d0a0d125ae	a02f6df0059a9	Autumn Elegy		
 t003d57236e919d6c	ae79294db81af	Snow Fall		
 t004dc05b5b404572	a456b12c0c0fc	Moody's Mood For Love		
@@ -132,6 +133,7 @@ t0b512dfe86384217	aa0c822cb724e	Corcovado
 t0b54f519f90c9e06	a121d03724fd7	Happy Blues		
 t0b626c363e7bf71e	a39796b24299e	Adventures In Paradise		
 t0b7280e9371f97fb	a5582f30391ee	Arashi No Ato		
+t0b8213bae2d57e1e	a8342760f5b87	Black Narcissus		
 t0ba00a81530aa42d	af9b611a1ac46	Wade In The Water		
 t0bb8d28b29362dee	a506bb1e63b87	How Hard Can It Be		
 t0bc32cb75f8e396d	af12b59ddbc22	See Line Woman		
@@ -338,10 +340,12 @@ t1af457255342e7f8	a3adeee40a48a	Coyote
 t1b01e6bf3efd78ce	a934ea7ebe7f7	Blessed Unrest		
 t1b0afb9d92d5ddd7	a345d1b1e143d	N.t.		
 t1b19bbeb1e2feff2	a6b70f4fd9071	Emergency On Planet Earth		
+t1b30f26f236f0f4e	a2b6d325bc5c3	Tubaluba		
 t1b4ece722c1ab1aa	aa5207d9a5605	Love is All that's Real feat. Irwin Hall		
 t1b559b5874cac80b	a5a8c95c16787	Little Victories		
 t1b60d48014203897	a59242775886d	Come Rain or Come Shine		
 t1b670542bf20f3a4	a43b562e3da6d	I Concentrate On You		
+t1b73609af0edf481	aa0c42fc9d262	Run		
 t1bad19b94f0005dd	af9b611a1ac46	Whisper Zone		
 t1bc887874187e733	a37cd2c74bb1a	Lady Day and John Coltrane		
 t1bfba8e23c6da56b	ac44e405a9fef	‘Creation – Abasi and Atai’ ft. Sanity & Daru Jones		
@@ -351,6 +355,8 @@ t1c3adc4a15e245b6	ac3e98aa5133a	Fascinating Rhythm
 t1c40ef81a0631f47	a3c3abb1abeae	I Get A Kick Out Of You		
 t1c624e6af092248f	a6716b5a7ac14	In the Winelight		
 t1c69aedf7b39b01a	a37cd2c74bb1a	I Think I'll Call It Morning		
+t1c93ee447068a540	ab80157c235e6	Why Am I Treated So Bad		
+t1ca4dae32312c817	a85c4581e8f96	Yes We Can Can		
 t1caaa0604bc4d408	a96b775f0b732	Little One		
 t1cb2eb3748d1501f	a44f433718c66	Cariba!		
 t1cbfa7da48930540	a7149144ae674	No Buts No Maybes		
@@ -576,6 +582,7 @@ t2d4325218a6f644b	ad8bff9caf086	Don’t You Worry 'Bout A Thing
 t2d4a1d77676ceb73	ab951792db0b1	Come and See, a Sparrow Singing Jazz		
 t2da6c5a26e0da9a4	a413aee631a11	What A Difference A Day Made		
 t2dada65cd217ef94	afcf26908a0be	Song for My Father		
+t2daf0bf306dafdfe	abe3e574e24d7	M A C E O		
 t2db441914f56888d	aa94b57bfc041	The Real Thing		
 t2dfeffb34c1e75b2	a357f17c9add4	Theme from Selva		
 t2e192ce231c27791	ae7e6b3f0089c	Only Want You		
@@ -787,6 +794,7 @@ t3d4c76d024cccc0a	a70fa54c2ebaf	Jammin'
 t3d5d4fce377ddf3c	a34597234672c	Happy People		
 t3d84b2781d26d6e2	a889d212f2452	Where Are We Going?		
 t3d92dafcc6aec938	a702e5b357541	Spellbound		
+t3daeae5d71026940	ac47703de4e6b	Love Is Here To Stay		
 t3dbf43c6d152c5bf	a7ca31b4d4615	My Old Flame		
 t3dd2922e5de6dae8	a223569220e1f	Guitar Boogie		
 t3de4a9d7b1e9f30f	ad5e6deec37d3	This I Dig Of You		
@@ -851,6 +859,7 @@ t41daebc3f0985d2b	ade52e8e9471b	Stormy Weather
 t42040e6cef9f4146	adf0cd1088a4a	Eu Quero Tudo		
 t42405c7d50a6275e	ac957b7c161af	Honky Tonk - Instrumental		
 t425a6a9481644f2d	a25c8d14be629	Christmas		
+t42796c2d9f433b15	ac47703de4e6b	I've Got Love To Keep Me Warm		
 t427c4beae4b8d6a6	a1065e01e611f	Papillon		
 t428a75943f0911c1	a71dc49fe6d58	Easy To Love		
 t428f2a8a4dd54a18	aeb988dce0f36	The More I See You		
@@ -1058,6 +1067,7 @@ t524976b3986d7b45	a9ab5bbe9e64c	Keep On Truckin'
 t5265ccf48951125d	a06064fee31d4	Drummers Talk		
 t528efb021758f279	a0bf204bc1898	I'm Diggin' You - Like an Old Soul Record		
 t52969b89709abab2	aa867f7807b59	Compared To What?		
+t52a4fe378a21917a	ad456e27c850b	Honey from the Jar		
 t52d6203d0efc5d95	a5843684758d6	Beijo aka Brazilian Rhyme		
 t52dfcfb75a1eebf8	a6e42c3b48c48	No Blues		
 t52f2520daa227098	a3218bfae5526	I Couldn't Love You More		
@@ -1079,6 +1089,7 @@ t53c009275ed9afed	a0bfc4a12a13b	Floating Parade
 t53c977c17e481139	ac21421af62dd	Joy Shout		
 t53e13ccbd4cc429b	a1c89cf20b7f2	Struttin' With Some Barbecue		
 t54465f4bacb7837c	a3c3abb1abeae	Fine And Mellow		
+t545dd55c62dcd2a4	a40a880b4327a	Reborn		
 t54786940782489a4	a20394cc283fc	Elegy		
 t54889333c759809a	ac8a64989f0bb	Rebel Rebel		
 t5496ba3e5621b5e3	ab3f6deb82841	reverie		
@@ -1144,6 +1155,7 @@ t59019a3d6a9aac05	a542099706c7d	Heaven
 t59082af85ca6cef1	a84e7ca34675d	Cordoba October		
 t592ef773133247c2	a7539cb3cb82b	Unexplained		
 t5967f69bbe813f87	a898ba9dfad0f	Solitude		
+t5978490753ef6b05	aba389b7951b1	What A Wonderful World		
 t598a35df26b31a81	ab041906c1b83	Free Ride		
 t59996591a4edf018	a6716b5a7ac14	The More I Have You		
 t59a4312bb9dd3a11	a51d64fcde493	Along Came Betty		
@@ -1180,6 +1192,7 @@ t5c07c9665717694d	a045d8d2ce6a7	If You’re Going To The City
 t5c1db957abc6c332	ab7e6882514d9	Running Away		
 t5c92dd8556e2b3c8	afcf26908a0be	Liberated Brother		
 t5c96a89439e8d3fe	a5587ef5a20f7	G'wan Train		
+t5c99c37d115bb939	a4e0f474f2b3b	Oh No		
 t5ca2b46152942baa	ad5e2ef9c990a	Fjone Calling		
 t5ca774f30a77c358	a5587ef5a20f7	I'll Be Good to You		
 t5cbd70c83cd62af6	a745c127b4fd6	Get On With Gettin' On		
@@ -1272,6 +1285,7 @@ t6371d5b1938fec24	ae79294db81af	Poinciana
 t6377e14228dda7f1	ab22142201c7c	Osondi Owendi		
 t637c57b554927ab1	a7e87c108fe7d	Rainey		
 t638336f68c0d9fed	a56b47baca3be	I'm Still Standing		
+t63837e93b4a3c224	a4b31b20922ec	Ida, Sweet as Apple Cider		
 t639f232fa0d303f7	a5843684758d6	September		
 t63fcccfe44f2773e	ace992fbc23fd	G Time		
 t6439a57eff5ccc0c	ae64b8178a161	El Barrio		
@@ -1456,6 +1470,8 @@ t72d4e0e9d022cfc2	a7a924ae3ff9b	St. Thomas
 t72df89b3a1d16f2c	a22eb3ee0dcc5	Love Is A Losing Game		
 t72f5113e34e16aed	a927e805fc187	Dear Limmertz		
 t72ff43cd30c73bcc	aa77f39ba9c76	Walk On By		
+t732275333f8f0b23	a19b297dbd149	Breezin'		
+t735131168a151240	a7b56be1876fa	Good Morning Heartache		
 t7369c2d52faf6d85	aacd11b3bd46d	Brother Of Mine		
 t7399c90e3184ebb9	a1c10713230cf	Blind Girl		
 t73a2271c566f769c	a254d24dceea8	East River Drive		
@@ -1501,6 +1517,7 @@ t76395f64d98ecbeb	a2016425e2c6b	Rise & Shine V2
 t763d50b2eecf3f14	a27f627acb6c3	Harvest Moon		
 t764d87627bbaa497	a87dc24dd7a68	Just The Way You Are		
 t7651084d250c302f	afca80e3c042e	Hey Boogie		
+t767eb995051f79ff	a535e4093855e	Bayou Drive		
 t76eac0eaac7bb16c	a370805e0b6e1	Free		
 t76f1d1212b4d3b39	a4472af914ea6	Shelda		
 t77090c47c0dceeba	a59c3cc552c4a	Marea		
@@ -1519,6 +1536,7 @@ t77d933b1be36df06	a59d50c52dc15	Fallowfield Loops
 t7805f9ac57ad8a9c	a2094073c1e2c	Phrygian Blues		
 t780f51fe0ca8850b	a370805e0b6e1	Ohh		
 t782d7195bf3f8c6d	a437cd5c42f3f	Right Time		
+t783fd0acb5fde05e	af95cf3678fe6	The Ness		
 t787a363b4f36444f	a922aa9f71b50	Au Bord Du Gange		
 t78a1c2d2b841d053	a563606c52822	Amalia		
 t78ae71ff62e8258e	a63aad9b32c50	Groovin' For Mr.g		
@@ -1574,6 +1592,7 @@ t7c459056dcc62370	a4b33303e4d77	Confession
 t7c62026c1da51380	a365fd141aa59	Moon Rise		
 t7c67b19898189078	af937bf66050f	Central Park West		
 t7c6c8146675b876d	ae919487cb6e5	Platinum Jazz		
+t7c844393043b5db6	a9721a4424967	The Book		
 t7caee53bf06c6a8c	affc8b2ec2845	Roy Allan		
 t7cdb3c12a8463dee	af91bf46fa22e	Si Dama De Cali - Live Session, Music Tastes Good, 2018		
 t7cdbd0ff0b2d3181	a2d88f9ba6bd6	Optimistic		
@@ -1583,6 +1602,7 @@ t7d17ca4bac194981	a74b2395a3574	Soul Eyes
 t7d2872721351f6e8	a5fb056aa429f	For The Longest Time		
 t7d3f4ad2a87393fb	ace6b400ae36d	Fire		
 t7d42055273c693e6	a1ed07b4424f8	Maiden Voyage		
+t7d711752cb85b2d9	a35986dc7e70e	Lawdy Miss Clawdy		
 t7d85deedc93230e9	adaeec0daa28d	Diaspora		
 t7d9bbe7ebd64f563	a23b5385b999d	Magic Moments		
 t7da18750c1415ae6	a075d1469df2b	Until		
@@ -1668,6 +1688,7 @@ t8379d9159891940b	a4b822669c8a3	Black Coffee
 t8388d350ad85f97e	aaa382c9eca7f	Still Alive		
 t838e211e0a97bf4e	a5e976294e908	Emigrantes		
 t839827e41069b303	ae73a34b6254e	Say Less		
+t8399fd048a92e56b	ad6537b2e0e57	At the Mardi Gras		
 t83a5277d75f35ffd	a448036510a46	The Way It Is		
 t83af500f5022a5ea	a1d17d5388320	Mind Is On Vacation		
 t83c1479e99dfcbd6	a75ca3cd52a93	The Closer I Get to You		
@@ -1720,6 +1741,7 @@ t873d7ea6e7286248	a88cb5be13927	Last Tango In Paris
 t874c540dc87c252d	aefff1d563087	Crazy Cryin'		
 t87770111b4b0d313	a1c10713230cf	You Can Leave Your Hat On		
 t87782603a457faba	acfffb3ca0b13	Cables		
+t8779b3f6b035eaed	a7ec39c2dd575	Love Poems		
 t877b99fc0d410cb7	a055ffc6428d1	Cry Me A River		
 t879fe3782b581fd5	a7de1500f5835	This Girl		
 t87e358e74bcfc494	a5dee2d26f2bb	Spectrum		
@@ -1749,6 +1771,7 @@ t89a89092b3b0edd4	abad983142366	Close Enough For Love
 t89ae96321c0b8568	afe6aaf55465b	Hound Dog		
 t89afbdbd550ffa23	a92ce05ce6af3	Gossip		
 t89b1de1276a55566	a176730d0d61b	These Are The Days		
+t89c0eb7c3e911b16	a87023eaa8ef4	Willow Weep for Me		
 t89cdab48c9a1f26a	a32db2ccb901c	Jug Band Music		
 t89fae6f0aa2228b7	acb9c0115cef1	Fever		
 t8a26e71ca6db5a57	ac312f77e1985	Blue in Green		
@@ -1762,6 +1785,7 @@ t8ac53d86ddfeefb5	a9406fef8c5bf	Route One
 t8addad2788a9e25d	a642dd3274dd1	The Creator Has A Master Plan Part II		
 t8ae9a3256ba5ae19	abcab42878c39	Five Feet Tall		
 t8afa4e0fe684bcba	aa9c90b2d2972	Hypnotize		
+t8affd1b7e3b89c32	a0fe688bfb4e3	Right Through Me		
 t8b07a7099d79188b	ab0e3913e66f3	Sweet Rain		
 t8b132e12f44a03b8	a716aa01cca8b	Wade In The Water		
 t8b13e795f70c5d0f	a7c0ecc82d4f2	Winter Song		
@@ -1769,6 +1793,7 @@ t8b2c220c76dea9cc	abcac8579be6a	Back To The Beginning
 t8b533d6ab02e1eec	a85dd7e22d12e	Serbilia		
 t8bb2652d85d8842c	ac63df9dda751	Lullaby for Runaways feat. Mathias Eick		
 t8bd7bb9d115860fc	a62261d9ae3ee	Always There		
+t8be13c2c984d4adc	a55ba84408e90	Papa's Got A Brand New Bag		
 t8bfa8d3b6cde5b72	acd5435a67f20	Speak Low		
 t8c037460e340c780	a6cb993dc5790	Casanova		
 t8c367310b51fbf9b	aac34287aa1d4	Deep		
@@ -1897,6 +1922,7 @@ t96dff1567d15c35e	a031d26516e8c	September Song
 t9709ca0fa063661b	a96b775f0b732	Milestones		
 t970d2372210706c9	aba506881f0af	To Prove My Love		
 t9717b9f8efbeb616	a47cf73b50ea5	Smile		
+t97293f54c0cae94b	a0f3b9ba88011	Freezing Up Orange Street		
 t97341afbbe282a77	adb1fccecdcf8	Solid		
 t97432bb474604055	af77e3e63f20e	Light My Fire		
 t9748d1884c9bdc3a	ab3944717c79a	Peace On Earth		
@@ -2072,6 +2098,7 @@ ta615a289c2431219	a6f9fd8db7760	Smokestack Lightnin'
 ta635cfc261f6ec33	a9406fef8c5bf	Interstellar		
 ta64d18196365dee4	ab38f73e5244c	Moments Brighter Than The Sun		
 ta65fc72bc217a76d	ab098db90c715	Magic Fingers		
+ta66b30a06039d433	a950273f06dab	Got You On My Mind		
 ta66dc252cd497b10	a72860ae96756	Marie		
 ta680958cd89686e7	a3da307d99358	Jazz Hands		
 ta69821c285e06473	a2ddf86a03e89	M.o.v.e		
@@ -2358,6 +2385,7 @@ tbbdfd57218435890	a145ebedf850f	Day Dreaming
 tbbe3016cb04d7e2b	a563606c52822	C'est Magnifique		
 tbbe44dd5be1f1043	ab9829c4e330b	Isn't She Lovely		
 tbbe8c3823022baad	a66bc802e28b0	Nature Boy feat Hazel Fernandes		
+tbbfc370b78c2350d	aa686699d0dad	I Apologize		
 tbc04e78f361b0dad	a5fc98f99cc0f	Rosetta		
 tbc0d7765475fa0a1	a98fc99ab4fcf	Golden		
 tbc34f9129824d9e0	a978b65f3a09d	snowflake		
@@ -2551,6 +2579,7 @@ tc94c3b15611ed7f3	a5587ef5a20f7	I'm Gonna Miss You in The Morning
 tc97a6301f1cbe2a5	ad9d488f8da3e	Save Your Love for Me		
 tc9834fc04b73b952	a413aee631a11	I Could Have Danced All Night		
 tc9bccedf48d3257e	a7ac94d449a62	Superfly		
+tc9d9ea904190efb4	ad60ea7a4eb18	Give More Power To The People		
 tc9f05df0eaa90af5	aa2c19020f0a1	Mary Jane		
 tc9f8fdb68c7f7dea	a627ccb1d3162	Nova Bossa Nova		
 tc9fe72d28aa2f1fa	ae0a13eecda48	Sent For You Yesterday		
@@ -2594,6 +2623,7 @@ tccb7c908054f41da	a87dc24dd7a68	I'm Not In Love
 tccd5f5914b1132ce	a61620f7c53e4	If You Love Me		
 tcce12150d75bbe1c	aa82714a41892	You've Got It Bad Girl		
 tcce689cb9fb207d0	a6732baa33294	I Get The Blues When It Rains		
+tcd128c29a3377b82	a46edf01c79e1	Pick Up Sticks		
 tcd1290c7854af029	a9ba3d713c7a3	Miss Kane		
 tcd17bf73d1798209	af83aa2858087	Easy Does It		
 tcd3058a8a852ce0a	a413aee631a11	I Get A Kick Out Of You		
@@ -2741,6 +2771,7 @@ td815c7b96d097993	aa35558899c56	Better Not Look Down
 td8199893aa7c8fd7	a96b775f0b732	Yaphet		
 td85766f8e3543457	a809f28678eab	Talking Loud & Saying Nothing		
 td868b9a826571e48	a3c3abb1abeae	It Had To Be You		
+td88a3123c74b202a	a6732baa33294	Poor Boy Blues		
 td88d00bdef9bf1c6	a721dc6430e71	When I'm Falling		
 td8aa57108039fb1f	a7f538b15b451	Brazilian Tapestry		
 td8aa82a474350e9b	a8edae109b0fb	Fire Night		
@@ -2812,6 +2843,7 @@ tddf04bbc9d92fab0	aa2c19020f0a1	Sweet Thing
 tddfcba093078ddd8	a7e9e3ce4e8dd	Carry It		
 tde02f33c57392d26	a1065e01e611f	A Night In Tunisia		
 tde26b72608ec882b	ac99d9233e4b8	Ballerina		
+tde2deaae95ffe642	a47cf73b50ea5	God Rest Ya Merry Gentlemen		
 tde34b8b89c181c87	ad7d64ebb6fdb	Rodeo Drive		
 tde472cd1cd2fc64b	a0305acc4613f	Should I Stay Or Should I Go		
 tde4fa3eddb4efe6d	a54be588f1a30	Trouble Man		
@@ -2885,6 +2917,7 @@ te399a03f55b6e7af	a05966fad978d	River
 te3bf254300968741	a3218bfae5526	Pearls		
 te3c97f2f0b22b98e	a36366369b545	Soul Vibrations		
 te3cd2da68702abed	aedfd86b2aed3	I Cant Stop Loving You		
+te3d2836acd779614	a7dc1232fa6fc	Be Thankful		
 te3da2c9149c2414c	ade52e8e9471b	Gonna Love You More		
 te40c8680cfc80e3a	a26d688c5d971	Butterfly		
 te40d46eac4745446	a56b47baca3be	The Man		
@@ -2983,12 +3016,14 @@ tebc53a2913af7475	a2253532f6a03	Mantra
 tebd10ddfe96f5560	a714997662783	Two Steps		
 tebd6203bd534b87a	a1065e01e611f	What Cha' Gonna Do For Me		
 tebecd8538fcfc18e	ae9baacee5777	There's Nothing Like This		
+tebf9472689dd969e	a8ddc6a408761	St. Louis Blues		
 tec1885da0d784a0d	a05966fad978d	God Must Be a Boogie Man		
 tec213645f1045f6e	a6af71271da4e	High Heeled Sneakers		
 tec71ac3ebb0a3216	aa82714a41892	He's Misstra Know It All		
 tec71acb944090a07	af77e3e63f20e	Black Magic		
 tec805b79ad12ed45	a0bbec8c3674e	I love Being Here With You		
 tec864367ba17068b	a33c8dbf11b09	Ocotillo		
+tec958638e1410ee0	a6387d0849c3d	Westmoreland - feat. Asheber		
 teca7b488cd2ab5ee	af12b59ddbc22	Little Girl Blue		
 tecc76176233b7bc8	a5f4108858aa5	Rocks in My Bed		
 tecd87b8fc16288c5	ae267b3ceb62a	Mazurka		
@@ -3068,8 +3103,11 @@ tf2c508903a1109b3	ac2f893ba2bed	St. Louis Blues
 tf302a685b5ea330e	a1c89cf20b7f2	We Have All The Time In The World		
 tf308ad9d8f43ed94	a5712e4bf0249	Ability to Swing		
 tf31433bcccd85df1	aab4e0fa7a408	Joy		
+tf32f5144a950915e	ade52e8e9471b	At Last		
 tf35e0fd3afc6034a	a6716b5a7ac14	Some Children See Him		
+tf3698a64ff11bc4c	afb4bf4cede02	Skating		
 tf36d3b190da63ba1	a9c90ed1140f4	Maiden Voyage		
+tf379c06bb0218ea4	a361cecb3736b	Red Clay		
 tf37bb666ac57e07e	a1c89cf20b7f2	Christmas in New Orleans		
 tf3817c7206dbb177	a93a3502f1719	Never Tear Us Apart		
 tf38213b550052bf8	a0ed13667d28d	What The World Needs Now Is Love		
@@ -3163,6 +3201,7 @@ tfab8e71bb1f81f2f	aa586f6b00c57	Fine Biscuits
 tfac4c885819528d1	a24f9884434dd	Boa Viagem		
 tfad5c415e2d3bccb	ab7e6882514d9	Zaius		
 tfad73e21d7c4f9f4	ababd9af7b86f	Praying Mantis		
+tfaebe818db18c779	ab7e632891c83	Cardova		
 tfaede6aa0af63140	a0bbba672313f	It Ain't Necessarily So		
 tfafa21f687f0ef21	ac66bfefb6df7	If I Had You		
 tfb0e1199d5e83c85	a70fa54c2ebaf	Superwoman		
@@ -3196,8 +3235,10 @@ tfd8929e261be89c7	a0bf204bc1898	Don't Look Any Further
 tfd943784ebb9663a	a542099706c7d	Tadow Ft. FKJ		
 tfda878d87c883f92	a0a7f747e51fc	I Can See		
 tfdb0ff2f5af6bafd	a12262006a306	In the 6th		
+tfdc161391a1013a4	a3b2d23524549	Check Your Bucket		
 tfde9d487261120a9	a00f9576a9e30	Such A Night		
 tfe0964c71dbbd558	aacdcd3a27a16	Hello		
+tfe1364e5a1c29b45	af194b40fe1a7	Blue Sky Day		
 tfe89c5452ffa9276	a74b2395a3574	Ex-Factor		
 tfea2e16d07b857f7	ae64d9707c8a9	I Could Have Danced All Night		
 tfeac70972d3b8dd4	a7428d9289b40	My Song		
